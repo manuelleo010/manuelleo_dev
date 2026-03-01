@@ -123,6 +123,9 @@
     article{
     width: 80%;
     height: fit-content;
+    margin: auto;
+    margin-top: 1em;
+    margin-bottom: 0;
     }
     /*contact tab styles*/
     .contact-panel{
@@ -141,6 +144,7 @@
 }
 
 }
+
 
 
 
