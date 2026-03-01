@@ -152,7 +152,6 @@
     align-items: center;
     justify-content: center;
     margin-top: 3em;
-    background-color: red;
 }
 
 .tech, .health{
@@ -372,5 +371,6 @@ article:hover{
     }
 
 }
+
 
 
