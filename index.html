@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>manuelleo_dev portfolio</title>
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="responsiveweb.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="./styles/responsiveweb.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
@@ -23,8 +23,8 @@
             </div>
             <div>
                 <ul class="nav-links">
+                    <a href="Articles.html"><li id="experience">Demo Articles</li></a>
                     <a href="skills.html"><li id="skills">Skills</li></a>
-                    <a href="experience.html"><li id="experience">Experience</li></a>
                     <a href="services.html"><li id="services">Services</li></a>
                     <a href="contact.html"><li id="contact">Contact</li></a>
                 </ul>
@@ -57,18 +57,19 @@
                     -About me 
                     <i class="fa-solid fa-user"></i>
                 </p>
+                <div class="image-profile">
+                    <img src="./public/images/manuelleo.jpeg" alt="Emmanuel wearing a white shirt and black tie">
+                </div>
             </div>
 
             <div class="division 2">
                 <div class="about">
-                    <p>I am a Level 400 Pharmacy student and a Front-End Developer 
-                        with over 3 years of experience bridging 
-                        the gap between healthcare expertise and digital innovation.</p>
-                    
+                    <div class="blogwrap">
+                        <div class="personalblog">Student Pharmacist, PharmD (Rx28)</div>
+                        <div class="personalblog">Health Content Writer</div>
+                        <div class="personalblog">Front-End Developer</div>
+                    </div>
                 </div>
-            </div>
-            <div class="image-profile">
-                <img src="./public/images/manuelleo.jpeg" alt="picture of me in white shirt and a black tie" >
             </div>
         </section>
 
@@ -93,15 +94,16 @@
             </div>
             
             <div class="box 2">
-                <a href="experience.html">
-                    <h2>
-                        -Experience
-                        <i class="fa-solid fa-book"></i>
-                    </h2>
-                    <hr>
-                    <p>3+ years of experience building and maintaining 
-                        responsive web <strong><em>click on the experience tab for more...</em></strong> </p>
-                </a>
+                <h2>
+                    -Demo Articles
+                    <i class="fa-solid fa-book"></i>
+                </h2>
+                <hr>
+                <p>Browse two writing samples:</p>
+                <ul class="demo-article-links">
+                    <li><a href="Articles.html#dental-implants-in-austin">Demo 1: Dental Implants in Austin, TX</a></li>
+                    <li><a href="Articles.html#invisalign-vs-braces-for-adults">Demo 2: Invisalign vs. Braces for Adults</a></li>
+                </ul>
             </div>
 
             <div class="box 3">
